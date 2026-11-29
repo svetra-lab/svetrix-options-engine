@@ -1,6 +1,6 @@
 [project]
 name = "svetrix-options-engine"
-version = "0.1.0"
+version = "0.2.0"
 description = "Svetrix options mathematics: pure functions, no I/O."
 readme = "README.md"
 license = "MIT"
