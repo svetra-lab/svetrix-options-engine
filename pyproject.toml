@@ -6,12 +6,18 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+  "numpy",
+  "scipy",
+]
 
 [dependency-groups]
 dev = [
   "pytest>=8",
+  "pytest-timeout",
   "ruff>=0.8",
+  "vollib",
+  "QuantLib",
 ]
 
 [build-system]
@@ -30,3 +36,4 @@ select = ["E", "F", "I", "B", "UP"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+timeout = 60
